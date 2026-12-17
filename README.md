@@ -1,6 +1,15 @@
-<<<<<<< HEAD
-﻿# Piper Custom Voices
-=======
-# Piper-Voices
-Repository to store and share custom piper voices for home assistant and other projects.
->>>>>>> adb71b1cc57883a70205012d6489de5eac9d3034
+﻿# Piper-Voices
+
+Repository to store and share custom Piper TTS voices for Home Assistant and other projects.
+
+## Available Voices
+
+| Voice | Folder | Quality | Sample |
+| :--- | :--- | :--- | :--- |
+| **Donald Trump** | 	rump/ | Medium (22050 Hz) | [	rump/sample.wav](trump/sample.wav) |
+
+## Folder Structure
+Each voice folder contains:
+- en_US-<name>-medium.onnx — Trained Piper voice model
+- en_US-<name>-medium.onnx.json — Voice config and tuned inference settings
+- sample.wav — Audio preview generated with default settings
