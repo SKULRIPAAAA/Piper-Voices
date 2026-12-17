@@ -1,0 +1,7 @@
+﻿raw/
+cache/
+wavs/
+*.ckpt
+*.webm
+*.aup4
+__pycache__/
